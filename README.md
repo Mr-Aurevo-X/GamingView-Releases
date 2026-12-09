@@ -25,7 +25,7 @@ winget install -e --id Microsoft.EdgeWebView2Runtime
 
 ## Updates
 
-The app reads `latest.json` from this repository's latest release, at startup and then every 24 hours (configurable, or off, in **Settings**). When a newer version exists, a badge appears in the title bar and the button opens the release page. **Nothing downloads or installs by itself.** Install the new version over the old one: your settings are kept.
+The app reads `latest.json` from this repository's latest release, at startup and then every 24 hours (configurable, or off, in **Settings**). When a newer version exists, a banner appears under the header: "See the release" opens the release page, "Later" closes it. **Nothing downloads or installs by itself.** Install the new version over the old one: your settings are kept.
 
 ## Contents
 
