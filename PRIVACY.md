@@ -24,7 +24,7 @@ The local data folder is `%APPDATA%\be.gamingview.desktop\` on Windows.
 
 | Request | Why | With whom |
 |---------|-----|-----------|
-| Public RSS / Atom feeds | Read the headlines | The outlets listed in `src/lib/feeds.ts` (about sixty) |
+| Public RSS / Atom feeds | Read the headlines | The outlets listed in `src/lib/feeds.ts` (about sixty), minus those you switch off, plus the feeds you add yourself in **Settings** (https only) |
 | Automatic translation | A title or excerpt in another language | `api.mymemory.translated.net` — **only that text leaves this PC** |
 | Price index | Prices tab | `raw.githubusercontent.com` (Pricify data) |
 | Price history | Prices tab, older series | `pricedrift.com.au` |
