@@ -15,6 +15,8 @@ Source code: private repository (development only). This repository only hosts r
 2. Run it. If SmartScreen shows "Windows protected your PC": **More info** → **Run anyway**. The binary is not code-signed; this is a reputation warning, not an antivirus verdict.
 3. Open GamingView from the Start menu.
 
+**Upgrading from 0.6.0 or older:** the installer shows "Already Installed". Choose **"Do not uninstall"**, then Next. "Uninstall before installing" fails with "Unable to uninstall!" because the registered publisher changed (gamingview → Mr-Aurevo-X) and the installer can no longer find the old folder. Version 0.7.0 then installs over the old one, in the same folder, and keeps your settings. This is needed only once: later updates work normally.
+
 **WebView2** is required (already present on up-to-date Windows 10 and 11):
 
 ```powershell
