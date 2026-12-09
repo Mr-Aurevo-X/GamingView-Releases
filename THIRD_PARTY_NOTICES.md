@@ -19,6 +19,7 @@ The components below are **not** covered by that license. Each stays under its o
 | react-dom | 19.3.0 | MIT — Copyright (c) Meta Platforms, Inc. and affiliates |
 | scheduler | 0.28.0 | MIT — Copyright (c) Meta Platforms, Inc. and affiliates |
 | @tauri-apps/api | 2.13.0 | Apache-2.0 OR MIT — Copyright (c) The Tauri Programme within The Commons Conservancy |
+| @tauri-apps/plugin-opener | 2.7.3 | Apache-2.0 OR MIT — Copyright (c) The Tauri Programme within The Commons Conservancy |
 
 Build tools (Vite, TypeScript, ESLint, Tauri CLI, …) are used to build the app and are not shipped in it. Their licenses are in `node_modules/`.
 
@@ -180,6 +181,7 @@ Notable obligations:
 | num-conv | 0.2.2 | MIT OR Apache-2.0 |
 | num-traits | 0.2.19 | MIT OR Apache-2.0 |
 | once_cell | 1.21.4 | MIT OR Apache-2.0 |
+| open | 5.4.5 | MIT |
 | option-ext | 0.2.0 | MPL-2.0 |
 | parking_lot | 0.12.5 | MIT OR Apache-2.0 |
 | parking_lot_core | 0.9.12 | MIT OR Apache-2.0 |
@@ -257,6 +259,7 @@ Notable obligations:
 | tauri | 2.13.0 | Apache-2.0 OR MIT |
 | tauri-codegen | 2.8.0 | Apache-2.0 OR MIT |
 | tauri-macros | 2.8.0 | Apache-2.0 OR MIT |
+| tauri-plugin-opener | 2.7.3 | Apache-2.0 OR MIT |
 | tauri-runtime | 2.13.0 | Apache-2.0 OR MIT |
 | tauri-runtime-wry | 2.13.0 | Apache-2.0 OR MIT |
 | tauri-utils | 2.11.0 | Apache-2.0 OR MIT |
@@ -281,6 +284,7 @@ Notable obligations:
 | tower-layer | 0.3.3 | MIT |
 | tower-service | 0.3.3 | MIT |
 | tracing | 0.1.44 | MIT |
+| tracing-attributes | 0.1.31 | MIT |
 | tracing-core | 0.1.36 | MIT |
 | tray-icon | 0.27.0 | MIT OR Apache-2.0 |
 | try-lock | 0.2.5 | MIT |
