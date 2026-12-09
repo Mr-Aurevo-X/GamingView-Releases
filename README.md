@@ -1,47 +1,39 @@
 # GamingView — Mr-Aurevo-X
 
-Journal local du jeu, de l'IA, de l'informatique et de l'industrie qui les fabrique.  
-Local news reader for gaming, AI, computing and the hardware industry.
+Local desktop news reader for gaming, AI, computing and the hardware industry.
 
-**Windows 10 / 11 · 64 bits** · PolyForm Noncommercial 1.0.0 · binaire **non signé** (SmartScreen possible).
+**Windows 10 / 11 · 64-bit** · PolyForm Noncommercial 1.0.0 · **unsigned** binary (SmartScreen may warn).
 
-Release : [Latest](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest) → `GamingView_X.Y.Z_x64-setup.exe`  
-Sources : dépôt privé (développement uniquement). Ce dépôt ne contient que les publications.
+Release: [Latest](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest) → `GamingView_X.Y.Z_x64-setup.exe`  
+Source code: private repository (development only). This repository only hosts releases.
 
 ---
 
-## FR — Installation
+## Install
 
-1. Télécharge l'installateur `GamingView_…_x64-setup.exe` depuis [Releases](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
-2. Lance-le. Si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires** → **Exécuter quand même** (binaire non signé, ce n'est pas un verdict antivirus).
-3. Ouvre GamingView depuis le menu Démarrer.
+1. Download `GamingView_…_x64-setup.exe` from [Releases](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
+2. Run it. If SmartScreen shows "Windows protected your PC": **More info** → **Run anyway**. The binary is not code-signed; this is a reputation warning, not an antivirus verdict.
+3. Open GamingView from the Start menu.
 
-**WebView2** est nécessaire (déjà présent sur Windows 10 et 11 à jour) :
+**WebView2** is required (already present on up-to-date Windows 10 and 11):
 
 ```powershell
 winget install -e --id Microsoft.EdgeWebView2Runtime
 ```
 
-### Mises à jour
+## Updates
 
-L'application lit `latest.json` de la dernière publication de ce dépôt, au démarrage puis toutes les 24 heures (réglable dans **Réglages**, ou désactivable). Si une version plus récente existe, une pastille apparaît dans la barre de titre. Le bouton ouvre la page de la publication. **Rien ne se télécharge ni ne s'installe tout seul.** Installe la nouvelle version par-dessus l'ancienne : tes réglages sont gardés.
+The app reads `latest.json` from this repository's latest release, at startup and then every 24 hours (configurable, or off, in **Settings**). When a newer version exists, a badge appears in the title bar and the button opens the release page. **Nothing downloads or installs by itself.** Install the new version over the old one: your settings are kept.
 
-## EN — Install
+## Contents
 
-1. Download `GamingView_…_x64-setup.exe` from [Releases](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
-2. Run it. If SmartScreen shows "Windows protected your PC": **More info** → **Run anyway** (unsigned binary, not an antivirus verdict).
-3. Open GamingView from the Start menu.
+- `GamingView_X.Y.Z_x64-setup.exe` — Windows installer (NSIS)
+- `latest.json` — latest version number, read by the app
 
-The app checks `latest.json` from this repository's latest release at startup and then every 24 hours (configurable or off in **Settings**). Nothing downloads or installs by itself: the button opens the release page.
+No account, no telemetry. Network use: public RSS feeds, MyMemory translation, price indices, and this version check. Details: `PRIVACY.md`. Third-party components: `THIRD_PARTY_NOTICES.md`. Security reports: `SECURITY.md`.
 
 ---
 
-## Contenu / Contents
-
-- `GamingView_X.Y.Z_x64-setup.exe` — installateur Windows (NSIS)
-- `latest.json` — numéro de la dernière version, lu par l'application
-
-Pas de compte, pas de télémétrie. Réseau : flux RSS publics, traduction MyMemory, indices de prix, et cette vérification de version. Détail : `PRIVACY.md`. Composants tiers : `THIRD_PARTY_NOTICES.md`.
-
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved. Licence : `LICENSE` (résumé : `LICENSE.fr.md`). Marque : `TRADEMARK.md`.  
-Dépôt en lecture seule : pas d'issues ni de pull requests.
+Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.  
+License: `LICENSE` (PolyForm Noncommercial 1.0.0; French summary in `LICENSE.fr.md`). Trademarks: `TRADEMARK.md`.  
+Read-only repository: no issues or pull requests.
