@@ -1,5 +1,7 @@
 # GamingView — Mr-Aurevo-X
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
+
 Local desktop news reader for gaming, AI, computing and the hardware industry.
 
 **Windows 10 / 11 · 64-bit** · PolyForm Noncommercial 1.0.0 · **unsigned** binary (SmartScreen may warn).
@@ -34,8 +36,10 @@ The app reads `latest.json` from this repository's latest release, at startup an
 
 No account, no telemetry. Network use: public RSS feeds, MyMemory translation, price indices, and this version check. Details: `PRIVACY.md`. Third-party components: `THIRD_PARTY_NOTICES.md`. Security reports: `SECURITY.md`.
 
----
-
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.  
-License: `LICENSE` (PolyForm Noncommercial 1.0.0; French summary in `LICENSE.fr.md`). Trademarks: `TRADEMARK.md`.  
 Read-only repository: no issues or pull requests.
+
+## License
+
+GamingView is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Required notice and copyright: [NOTICE](NOTICE). Trademarks: [TRADEMARK.md](TRADEMARK.md). An informative French summary is in [LICENSE.fr.md](LICENSE.fr.md); only the English text is binding.
+
+Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
