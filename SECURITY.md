@@ -8,7 +8,7 @@ There is **no** Mr-Aurevo-X backend, **no** account, and **no** telemetry.
 Settings, cache and translations stay on this computer (see `PRIVACY.md`). They are **not** sent to Mr-Aurevo-X.
 
 Outbound network (when it happens):
-- Public RSS / Atom feeds listed in `src/lib/feeds.ts`
+- Public RSS / Atom feeds listed in `apps/gamingview/src/lib/feeds.ts` (ViewKit)
 - Translation of a foreign-language title or excerpt (`api.mymemory.translated.net`)
 - Price index and history (`raw.githubusercontent.com`, `pricedrift.com.au`)
 - Version check: reads `latest.json` from https://github.com/Mr-Aurevo-X/GamingView-Releases (can be turned off in Settings). Nothing is downloaded or installed by the app
@@ -23,7 +23,7 @@ App **locale** Windows. Pas de serveur Mr-Aurevo-X, pas de compte, pas de télé
 Réglages, cache et traductions restent sur l’ordinateur — **pas** envoyés à l’éditeur.
 
 Sorties réseau possibles :
-- flux RSS / Atom publics listés dans `src/lib/feeds.ts`
+- flux RSS / Atom publics listés dans `apps/gamingview/src/lib/feeds.ts` (ViewKit)
 - traduction d’un titre ou d’un extrait en langue étrangère (`api.mymemory.translated.net`)
 - indices et historique de prix (`raw.githubusercontent.com`, `pricedrift.com.au`)
 - vérif. de version : lecture de `latest.json` sur GamingView-Releases (désactivable dans Réglages), **rien** ne se télécharge tout seul
@@ -42,8 +42,8 @@ Builds officielles uniquement : Releases de GamingView-Releases. Le code source 
 
 ## Reporting / Signalement
 
-Prefer a **private GitHub Security Advisory** on the release repository:  
-https://github.com/Mr-Aurevo-X/GamingView-Releases/security/advisories/new
+Prefer a **private GitHub Security Advisory** on the source repository:  
+https://github.com/Mr-Aurevo-X/ViewKit/security/advisories/new
 
 Do **not** open a public issue or pull request with exploit details.  
 This repo is a **read-only** distribution (`CONTRIBUTING.md`) — a private advisory is the **only** accepted security channel.
@@ -53,7 +53,7 @@ Dépôt en **lecture seule** : l’advisory privée est le **seul** canal sécur
 
 ## Hardening (high level)
 
-- Strict Content Security Policy in `src-tauri/tauri.conf.json`: the window loads only its own files
-- Feed URLs must be public HTTPS hosts (no localhost, private address or credentials); translation and price hosts are allowlisted in `src-tauri/src/lib.rs`
+- Strict Content Security Policy in `apps/gamingview/src-tauri/tauri.conf.json` (ViewKit): the window loads only its own files
+- Feed URLs must be public HTTPS hosts (no localhost, private address or credentials); translation and price hosts are allowlisted in `apps/gamingview/src-tauri/src/lib.rs` (ViewKit)
 - Feed text is shown as text, never injected as HTML
 - Version check only reads `latest.json` from GitHub hosts (allowlisted, HTTPS, 64 KB max); no in-app download or install of updates
