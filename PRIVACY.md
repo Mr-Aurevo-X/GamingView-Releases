@@ -34,6 +34,8 @@ GamingView is a reader: it needs the network. Every request goes straight from y
 | Version check | Reads `latest.json` of the public `Mr-Aurevo-X/GamingView-Releases` repository at startup, then every 6, 12 or 24 hours. Nothing is downloaded. Can be turned off in Settings | `github.com`, then the GitHub release file hosts (`release-assets.githubusercontent.com`, `objects.githubusercontent.com`) |
 | Article and release links | Opened in your browser only when **you** click | That site, under its own privacy policy |
 
+Translated, the operator of MyMemory, may keep the text sent for translation under its own terms: do not translate anything private. Translation is limited by MyMemory to a few thousand characters a day per IP address.
+
 A feed may redirect to another address of its publisher; the app follows the redirect only to a public HTTPS host.
 
 ## 4. Feed hosts
