@@ -11,6 +11,8 @@ Source code: private repository (development only). This repository only hosts r
 
 ---
 
+![GamingView](docs/screenshots/ui.png)
+
 ## Install
 
 1. Download `GamingView_…_x64-setup.exe` from [Releases](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
