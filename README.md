@@ -1,47 +1,60 @@
-# GamingView — Mr-Aurevo-X
+# GamingView
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
+[![GamingView version](https://img.shields.io/github/v/release/Mr-Aurevo-X/GamingView-Releases?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
+[![Platform: Windows 10/11 x64](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-555?style=flat-square)](#download)
 
-Local desktop news reader for gaming, AI, computing and the hardware industry.
+A local journal of games, AI, computing and the industry that makes them, for Windows, read straight from public feeds, grouped and cross-checked.
 
-**Windows 10 / 11 · 64-bit** · PolyForm Noncommercial 1.0.0 · **unsigned** binary (SmartScreen may warn).
-
-Release: [Latest](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest) → `GamingView_X.Y.Z_x64-setup.exe`  
-Source code: private repository (development only). This repository only hosts releases.
-
----
+This repository hosts the official installers. The source code is in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit) (`apps/gamingview`).
 
 ![GamingView](docs/screenshots/ui.png)
 
-## Install
+## Features
 
-1. Download `GamingView_…_x64-setup.exe` from [Releases](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
-2. Run it. If SmartScreen shows "Windows protected your PC": **More info** → **Run anyway**. The binary is not code-signed; this is a reputation warning, not an antivirus verdict.
-3. Open GamingView from the Start menu.
+A journal of games, AI, computing and the industry that makes them. Despite its name, it covers tech at large as much as video games.
 
-**Upgrading from 0.6.0 or older:** the installer shows "Already Installed". Choose **"Do not uninstall"**, then Next. "Uninstall before installing" fails with "Unable to uninstall!" because the registered publisher changed (gamingview → Mr-Aurevo-X) and the installer can no longer find the old folder. Version 0.7.0 then installs over the old one, in the same folder, and keeps your settings. This is needed only once: later updates work normally.
+- Four desks plus a front page that mixes them: **Gaming**, **AI**, **Computing** (systems, software, security, cloud, development, networks) and **Industry** (semiconductors, CPUs, GPUs, memory, peripherals, large groups).
+- Actors (NVIDIA, AMD, Sony, OpenAI, TSMC, …) cross the desks. Two articles become one story when their titles are close, or when they share an actor and a product name, within 72 hours.
+- **Week**, **Actors** and **Prices** (public price indices; not buying advice, and a price missing from the source is never invented).
 
-**WebView2** is required (already present on up-to-date Windows 10 and 11):
+The wire contract is described in [`apps/gamingview/schema/wire.schema.json`](https://github.com/Mr-Aurevo-X/ViewKit/blob/main/apps/gamingview/schema/wire.schema.json).
 
-```powershell
-winget install -e --id Microsoft.EdgeWebView2Runtime
-```
+Price indices are public data from their publishers (Pricify, CC BY 4.0; PriceDrift). They are not buying advice.
 
-## Updates
+## Download
 
-The app reads `latest.json` from this repository's latest release, at startup and then every 24 hours (configurable, or off, in **Settings**). When a newer version exists, a banner appears under the header: "See the release" opens the release page, "Later" closes it. **Nothing downloads or installs by itself.** Install the new version over the old one: your settings are kept.
+1. Download `GamingView_<version>_x64-setup.exe` from the [latest release](https://github.com/Mr-Aurevo-X/GamingView-Releases/releases/latest).
+2. Check its SHA-256 against the one given in the release note:
 
-## Contents
+   ```powershell
+   Get-FileHash .\GamingView_0.8.0_x64-setup.exe -Algorithm SHA256
+   ```
 
-- `GamingView_X.Y.Z_x64-setup.exe` — Windows installer (NSIS)
-- `latest.json` — latest version number, read by the app
+3. Run it, then start **GamingView** from the Start menu. To update, run the newer installer over the existing install.
 
-No account, no telemetry. Network use: public RSS feeds, MyMemory translation, price indices, and this version check. Details: `PRIVACY.md`. Third-party components: `THIRD_PARTY_NOTICES.md`. Security reports: `SECURITY.md`.
+Windows 10 or 11, x64, with the WebView2 Runtime (already present on an up-to-date Windows; otherwise `winget install -e --id Microsoft.EdgeWebView2Runtime`). The installer is not Authenticode-signed: if SmartScreen shows "Windows protected your PC", choose *More info* → *Run anyway*. That is a reputation warning, not an antivirus verdict.
 
-Read-only repository: no issues or pull requests.
+**Updates.** At launch, then every 6, 12 or 24 hours (Settings), GamingView reads `latest.json` from the latest release of this repository. If it is newer, a banner links to the release page. Nothing is downloaded or installed automatically; the check can be turned off in Settings.
+
+## Privacy
+
+No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight from your computer to a public feed or data provider, which sees your IP address. [PRIVACY.md](PRIVACY.md) lists every host the app contacts, what stays on your computer and how to delete it all.
+
+## Build from source
+
+See the [ViewKit README](https://github.com/Mr-Aurevo-X/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/gamingview`.
+
+## Security / Contributing
+
+Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 
-GamingView is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Required notice and copyright: [NOTICE](NOTICE). Trademarks: [TRADEMARK.md](TRADEMARK.md). An informative French summary is in [LICENSE.fr.md](LICENSE.fr.md); only the English text is binding.
+Copyright (C) 2026 Mr-Aurevo-X. GamingView is free software under the [GNU General Public License v3.0 or later](LICENSE), provided as is, without warranty of any kind. See [NOTICE](NOTICE), [TERMS.md](TERMS.md), [TRADEMARK.md](TRADEMARK.md) (names and logos are not covered by the GPL) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). An unofficial French note is in [LICENSE.fr.md](LICENSE.fr.md).
 
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+Versions 0.7.9 and earlier were released under the PolyForm Noncommercial License 1.0.0 and remain under that license.
+
+---
+
+[mr-aurevo-x.github.io](https://mr-aurevo-x.github.io)

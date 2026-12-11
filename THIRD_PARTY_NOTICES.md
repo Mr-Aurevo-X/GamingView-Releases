@@ -1,6 +1,6 @@
 # Third-party notices — GamingView
 
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved. GamingView's own code is under `LICENSE` (PolyForm Noncommercial 1.0.0).
+Copyright (C) 2026 Mr-Aurevo-X. GamingView's own code is under `LICENSE` (GPL-3.0-or-later).
 
 The components below are **not** covered by that license. Each stays under its own upstream license and copyright. Their authors do not endorse GamingView.
 
@@ -8,8 +8,8 @@ The components below are **not** covered by that license. Each stays under its o
 
 | Font | Files | Copyright | License |
 |------|-------|-----------|---------|
-| Outfit | `src/assets/fonts/outfit-400.woff2`, `outfit-600.woff2` | Copyright 2021 The Outfit Project Authors | SIL Open Font License 1.1 — full text in `src/assets/fonts/OFL-Outfit.txt` |
-| JetBrains Mono | `src/assets/fonts/jetbrains-400.woff2` | Copyright 2020 The JetBrains Mono Project Authors | SIL Open Font License 1.1 — full text in `src/assets/fonts/OFL-JetBrainsMono.txt` |
+| Outfit | `apps/gamingview/src/assets/fonts/outfit-400.woff2` (ViewKit), `outfit-600.woff2` | Copyright 2021 The Outfit Project Authors | SIL Open Font License 1.1 — full text in `apps/gamingview/src/assets/fonts/OFL-Outfit.txt` (ViewKit) |
+| JetBrains Mono | `apps/gamingview/src/assets/fonts/jetbrains-400.woff2` (ViewKit) | Copyright 2020 The JetBrains Mono Project Authors | SIL Open Font License 1.1 — full text in `apps/gamingview/src/assets/fonts/OFL-JetBrainsMono.txt` (ViewKit) |
 
 ## Front-end runtime (bundled in the window)
 
@@ -20,6 +20,7 @@ The components below are **not** covered by that license. Each stays under its o
 | scheduler | 0.28.0 | MIT — Copyright (c) Meta Platforms, Inc. and affiliates |
 | @tauri-apps/api | 2.13.0 | Apache-2.0 OR MIT — Copyright (c) The Tauri Programme within The Commons Conservancy |
 | @tauri-apps/plugin-opener | 2.7.3 | Apache-2.0 OR MIT — Copyright (c) The Tauri Programme within The Commons Conservancy |
+| @viewkit/core | 0.1.0 | Mr-Aurevo-X's own shared engine (ViewKit monorepo), same licence as this app: GPL-3.0-or-later |
 
 Build tools (Vite, TypeScript, ESLint, Tauri CLI, …) are used to build the app and are not shipped in it. Their licenses are in `node_modules/`.
 
@@ -33,7 +34,7 @@ Build tools (Vite, TypeScript, ESLint, Tauri CLI, …) are used to build the app
 
 | Source | Use | Terms |
 |--------|-----|-------|
-| Public RSS / Atom feeds (`src/lib/feeds.ts`) | Headlines and excerpts, shown with the outlet's name and a link to the original | Content © its outlets and authors. Not relicensed by GamingView. |
+| Public RSS / Atom feeds (`apps/gamingview/src/lib/feeds.ts` (ViewKit)) | Headlines and excerpts, shown with the outlet's name and a link to the original | Content © its outlets and authors. Not relicensed by GamingView. |
 | Pricify (`pricify-ai/pc-hardware-prices`) | Price indices and model tables | CC BY 4.0 — credited in the Prices tab |
 | PriceDrift (`pricedrift.com.au`) | Older price history, AUD | © PriceDrift. Read-only, credited by name |
 | MyMemory (`api.mymemory.translated.net`) | Machine translation of foreign-language text | © Translated srl, under its own terms of service |
@@ -42,7 +43,7 @@ Company, product and outlet names are trademarks of their owners (see `TRADEMARK
 
 ## Rust crates (compiled into the executable)
 
-The desktop executable links the crates below (Windows target, from `src-tauri/Cargo.lock`). Licenses are the SPDX expressions declared by each crate. Where a choice is offered (`OR`), GamingView uses the crate under any one of them. Full license texts ship with each crate's source on crates.io.
+The desktop executable links the crates below (Windows target, from `apps/gamingview/src-tauri/Cargo.lock` (ViewKit)). Licenses are the SPDX expressions declared by each crate. Where a choice is offered (`OR`), GamingView uses the crate under any one of them. Full license texts ship with each crate's source on crates.io.
 
 Notable obligations:
 

@@ -1,28 +1,29 @@
 # Trademark policy — GamingView / Mr-Aurevo-X
 
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+Copyright (C) 2026 Mr-Aurevo-X
 
-The PolyForm Noncommercial License 1.0.0 does **not** grant trademark rights.
+The code is free software under the GNU General Public License, version 3 or later (`LICENSE`). The GPL does **not** grant trademark rights: as allowed by its section 7, this policy declines to grant rights to the names and logos below and asks modified versions to be marked as different from the original.
 
 ## Names and marks reserved to Mr-Aurevo-X
 
 - **Mr-Aurevo-X**
 - **GamingView**
 - The **VoidGlow** interface name
-- The official GamingView icons and logos (`public/favicon.png`, `src-tauri/icons/`)
+- The official GamingView icons and logos (`apps/gamingview/public/favicon.png` (ViewKit), `apps/gamingview/src-tauri/icons/` (ViewKit))
 
-## Permitted non-commercial forks
+## Copies and forks
 
-If you modify and redistribute the software under the LICENSE (non-commercial only):
+You may copy, modify and redistribute the code under the GPL. In addition:
 
-1. Keep every copyright notice, SPDX header, and `Required Notice` line.
-2. **Remove** the branding above: names, logos, icons, and window titles that imply official origin.
-3. Do not present the fork as an official Mr-Aurevo-X or GamingView product.
-4. Do not use confusingly similar names.
+1. Unmodified copies of an official build may keep the names and logos.
+2. A modified version **must remove** the names and logos above (names, icons, window titles, installer branding) and must not present itself as an official Mr-Aurevo-X product.
+3. Do not use confusingly similar names.
+4. You are **asked**, but not required, to replace links that point to Mr-Aurevo-X support or contact channels (for example Discord or donation links) with your own.
+5. Keep the copyright notices, SPDX headers and legal texts, as the GPL requires.
 
 ## Third-party marks
 
-Names of companies, products, publications and platforms shown in the app (for example NVIDIA, AMD, Intel, Sony, Nintendo, Microsoft, OpenAI, TSMC, and the outlets listed in `src/lib/feeds.ts`) are trademarks of their respective owners. They are used only to identify the subject or the source of a story (nominative use). Their presence implies no affiliation, sponsorship, or endorsement.
+Names of companies, products, publications and platforms shown in the app (for example NVIDIA, AMD, Intel, Sony, Nintendo, Microsoft, OpenAI, TSMC, and the outlets listed in `apps/gamingview/src/lib/feeds.ts` (ViewKit)) are trademarks of their respective owners. They are used only to identify the subject or the source of a story (nominative use). Their presence implies no affiliation, sponsorship, or endorsement.
 
 ## Contact
 
